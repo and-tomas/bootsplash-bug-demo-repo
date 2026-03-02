@@ -1,3 +1,17 @@
+
+
+
+https://github.com/user-attachments/assets/6be6133a-efec-48ab-88d7-149aa827f3c5
+
+        Repro steps:
+        1. Press ☝️ button
+        2. Close app
+        3. Open app, but put it to background before splash screen is hidden
+        4. Press on notification
+
+_________________
+
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
