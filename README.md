@@ -1,4 +1,4 @@
-
+Recorded on emulator Pixel 9 Pro API 36
 
 
 https://github.com/user-attachments/assets/6be6133a-efec-48ab-88d7-149aa827f3c5
